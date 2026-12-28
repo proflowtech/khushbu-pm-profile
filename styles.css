@@ -311,13 +311,13 @@ button {
   border-radius: 20px;
 }
 
-/* Side-by-Side Exact Logo Strip */
-.logo-strip-section {
-  padding: 12px 0 clamp(20px, 3vw, 32px);
+/* Floating Circular AI & PM Tools Bubble Strip */
+.tools-bubble-section {
+  padding: 16px 0 clamp(24px, 3vw, 40px);
 }
 
 .logo-strip-label {
-  margin: 0 0 18px;
+  margin: 0 0 24px;
   font-family: var(--font-display);
   font-size: 11px;
   font-weight: 700;
@@ -326,49 +326,99 @@ button {
   color: var(--ink-muted);
 }
 
-.logo-strip {
+.tools-bubble-grid {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 20px 32px;
+  justify-content: center;
+  gap: 20px 22px;
+  padding: 16px 0 24px;
 }
 
-.strip-logo {
-  height: 36px;
-  width: auto;
-  max-width: 112px;
+.tool-bubble {
+  position: relative;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06), 0 2px 6px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(18, 18, 18, 0.04);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px;
+  cursor: default;
+  transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease);
+}
+
+.tool-bubble img {
+  width: 100%;
+  height: 100%;
   object-fit: contain;
   display: block;
-  mix-blend-mode: multiply;
-  opacity: 0.92;
-  transition: transform 0.25s var(--ease), opacity 0.25s var(--ease);
 }
 
-.strip-logo.strip-wide {
-  height: 30px;
-  max-width: 124px;
+/* Staggered wave vertical offsets matching the floating bubble aesthetic */
+.tool-bubble.b-high { margin-top: -22px; }
+.tool-bubble.b-up   { margin-top: -10px; }
+.tool-bubble.b-mid  { margin-top: 2px; }
+.tool-bubble.b-low  { margin-top: 12px; }
+.tool-bubble.b-down { margin-top: 22px; }
+
+.tool-bubble:hover {
+  transform: translateY(-6px) scale(1.14);
+  box-shadow: 0 16px 34px rgba(29, 59, 245, 0.14), 0 4px 10px rgba(0, 0, 0, 0.06);
+  z-index: 10;
 }
 
-.strip-logo:hover {
-  transform: scale(1.08);
+/* Clean hover tooltip showing tool name */
+.tool-bubble::after {
+  content: attr(data-tool);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+  transition: opacity 0.2s var(--ease), transform 0.2s var(--ease);
+}
+
+.tool-bubble:hover::after {
   opacity: 1;
+  transform: translateX(-50%) translateY(0);
 }
 
-.strip-divider {
-  width: 1px;
-  height: 26px;
-  background: var(--border-strong);
-  display: inline-block;
+[data-theme="dark"] .tool-bubble {
+  background: #ffffff;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+  border-color: rgba(255, 255, 255, 0.15);
 }
 
-[data-theme="dark"] .logo-strip {
-  background: #f1f2f5;
-  border-radius: 16px;
-  padding: 18px 24px;
-}
-
-[data-theme="dark"] .strip-divider {
-  background: rgba(18, 18, 18, 0.2);
+@media (max-width: 720px) {
+  .tools-bubble-grid {
+    gap: 14px 14px;
+  }
+  .tool-bubble {
+    width: 48px;
+    height: 48px;
+    padding: 11px;
+  }
+  .tool-bubble.b-high,
+  .tool-bubble.b-up,
+  .tool-bubble.b-mid,
+  .tool-bubble.b-low,
+  .tool-bubble.b-down {
+    margin-top: 0;
+  }
 }
 
 .edu-logo {
