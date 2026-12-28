@@ -98,6 +98,97 @@ const CASE_DETAILS = {
     `,
     tags: ["ChatGPT", "Claude", "Google Gemini", "Microsoft Copilot", "Perplexity", "n8n"],
   },
+  "proj-opd": {
+    eyebrow: "PROJECT 01 · HEALTHCARE / EHR",
+    title: "OPD Management System",
+    meta: "Digitizing outpatient clinical operations & patient journeys",
+    body: `
+      <p>Developed and managed an integrated healthcare management solution designed specifically for OPD doctors and clinics to streamline day-to-day clinical operations.</p>
+      <ul>
+        <li>Patient registration and digital medical history management.</li>
+        <li>Doctor appointment scheduling and management.</li>
+        <li>Centralized patient records and consultation history.</li>
+        <li>Management of medical reports, prescriptions, and diagnostic records.</li>
+        <li>Digital storage and retrieval of patient information.</li>
+        <li>Streamlined OPD workflows to reduce administrative workload and manual recordkeeping.</li>
+      </ul>
+      <p><strong>Product Objective:</strong> Digitize OPD operations and provide doctors with a centralized platform to manage patient journeys, clinical records, and appointments efficiently.</p>
+    `,
+    tags: ["Healthcare", "EHR", "Clinical Workflows", "Appointment Scheduling", "Digital Records"],
+  },
+  "proj-ecl": {
+    eyebrow: "PROJECT 02 · FINANCIAL SERVICES",
+    title: "ECL — Expected Credit Loss Management System",
+    meta: "Automated credit risk computation & loss estimation",
+    body: `
+      <p>Managed the development of an automated Expected Credit Loss (ECL) calculation and estimation platform for financial services.</p>
+      <ul>
+        <li>Automated Expected Credit Loss calculations based on historical and forward-looking credit risk data.</li>
+        <li>Implementation of credit risk assessment methodologies.</li>
+        <li>Integration of key risk parameters, including <strong>TTC PD</strong>, <strong>PIT PD</strong>, <strong>WIRR</strong>, and <strong>LGD</strong>.</li>
+        <li>Automated calculations and estimation of potential credit losses.</li>
+        <li>Reduced dependency on manual calculations and spreadsheet-based processes.</li>
+        <li>Centralized credit risk computation and reporting.</li>
+      </ul>
+      <p><strong>Product Objective:</strong> Automate complex credit risk calculations, improve accuracy, and enable financial institutions to estimate potential credit losses using historical and projected risk parameters.</p>
+    `,
+    tags: ["Credit Risk", "TTC PD", "PIT PD", "WIRR", "LGD", "Financial Services"],
+  },
+  "proj-partnership": {
+    eyebrow: "PROJECT 03 · CO-LENDING PLATFORM",
+    title: "Partnership 360 — Co-Lending & Partner Management",
+    meta: "Centralized partner lifecycle from onboarding to settlement",
+    body: `
+      <p>Conceptualized and managed an end-to-end partnership management platform for lending and co-lending business operations.</p>
+      <ul>
+        <li>End-to-end partner onboarding and configuration.</li>
+        <li>Digital partner lifecycle management.</li>
+        <li>Integration of lending and co-lending operational workflows.</li>
+        <li>Automated reconciliation and settlement processes.</li>
+        <li>Management of partner transactions and operational activities.</li>
+        <li>Workflow automation across the partnership ecosystem.</li>
+        <li>Reduced manual intervention through system-driven processes.</li>
+      </ul>
+      <p><strong>Product Objective:</strong> Build a centralized ecosystem to manage the complete partner lifecycle, from onboarding to reconciliation, while enabling seamless operations through end-to-end automation.</p>
+    `,
+    tags: ["Co-Lending", "Partner Onboarding", "Reconciliation", "Settlement", "Automation"],
+  },
+  "proj-patrata": {
+    eyebrow: "PROJECT 04 · LENDING AUTOMATION",
+    title: "Patrata — Digital Loan Eligibility & Soft Scrubbing",
+    meta: "Key Achievement: End-to-end assessment in ~90 seconds",
+    body: `
+      <p>Managed the development of an automated customer eligibility assessment and soft-scrubbing solution for lending operations.</p>
+      <ul>
+        <li>Automated customer soft-scrubbing and eligibility assessment.</li>
+        <li>Customer data validation and verification.</li>
+        <li>Evaluation of customer profiles against predefined loan eligibility criteria.</li>
+        <li>Automated processing of customer information.</li>
+        <li>Generation of eligibility results to support lending decisions.</li>
+        <li>Reduced manual verification and operational turnaround time.</li>
+      </ul>
+      <p><strong>Product Objective:</strong> Accelerate customer screening and eligibility assessment while improving operational efficiency and reducing turnaround time for loan processing.</p>
+    `,
+    tags: ["FinTech", "Soft Scrubbing", "Loan Eligibility", "~90s TAT", "Workflow Automation"],
+  },
+  "proj-rpa": {
+    eyebrow: "PROJECT 05 · PROCESS AUTOMATION",
+    title: "Robotic Process Automation (RPA) Initiatives",
+    meta: "Transforming repetitive manual processes into scalable workflows",
+    body: `
+      <p>Managed and delivered multiple robotic process automation initiatives to eliminate repetitive manual activities across business and operational functions.</p>
+      <ul>
+        <li>Identification of repetitive and rule-based business processes.</li>
+        <li>Automation of manual operational workflows.</li>
+        <li>Implementation of automated data processing and validation.</li>
+        <li>Reduction of human intervention in routine business activities.</li>
+        <li>Improved operational efficiency, accuracy, and processing turnaround time.</li>
+        <li>Streamlining of business processes through automation.</li>
+      </ul>
+      <p><strong>Product Objective:</strong> Drive operational excellence by transforming manual business processes into automated, scalable, and efficient workflows.</p>
+    `,
+    tags: ["RPA", "Process Automation", "Data Validation", "Operational Efficiency", "Enterprise"],
+  },
 };
 
 (function () {
