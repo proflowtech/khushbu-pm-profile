@@ -1587,3 +1587,15 @@ button {
     gap: 2px;
   }
 }
+
+/* Wide oval clearance for multi-word Product Management circle */
+.scribble-wide-wrap {
+  padding: 2px 18px 4px 16px;
+  margin-right: 8px;
+}
+
+.scribble-oval-wide {
+  inset: -12px -20px -14px -18px;
+  width: calc(100% + 38px);
+  height: calc(100% + 26px);
+}
