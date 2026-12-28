@@ -311,6 +311,94 @@ button {
   border-radius: 20px;
 }
 
+/* Side-by-Side Exact Logo Strip */
+.logo-strip-section {
+  padding: 12px 0 clamp(20px, 3vw, 32px);
+}
+
+.logo-strip-label {
+  margin: 0 0 18px;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.logo-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 32px;
+}
+
+.strip-logo {
+  height: 36px;
+  width: auto;
+  max-width: 112px;
+  object-fit: contain;
+  display: block;
+  mix-blend-mode: multiply;
+  opacity: 0.92;
+  transition: transform 0.25s var(--ease), opacity 0.25s var(--ease);
+}
+
+.strip-logo.strip-wide {
+  height: 30px;
+  max-width: 124px;
+}
+
+.strip-logo:hover {
+  transform: scale(1.08);
+  opacity: 1;
+}
+
+.strip-divider {
+  width: 1px;
+  height: 26px;
+  background: var(--border-strong);
+  display: inline-block;
+}
+
+[data-theme="dark"] .logo-strip {
+  background: #f1f2f5;
+  border-radius: 16px;
+  padding: 18px 24px;
+}
+
+[data-theme="dark"] .strip-divider {
+  background: rgba(18, 18, 18, 0.2);
+}
+
+.edu-logo {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  display: block;
+  mix-blend-mode: multiply;
+  flex-shrink: 0;
+}
+
+.edu-logo-wide {
+  width: 56px;
+  height: 26px;
+}
+
+.edu-school-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+[data-theme="dark"] .edu-logo {
+  background: #f1f2f5;
+  border-radius: 6px;
+  padding: 2px;
+  mix-blend-mode: normal;
+}
+
 /* Hand-Drawn Looping Ribbon Divider */
 .ribbon-divider {
   width: 100%;
