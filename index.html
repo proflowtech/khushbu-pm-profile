@@ -39,8 +39,8 @@
 
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="#how-i-work" class="nav-link">about</a>
-        <a href="#selected-work" class="nav-link">work</a>
         <a href="#experience" class="nav-link">experience</a>
+        <a href="#capabilities" class="nav-link">skills</a>
         <a href="#contact" class="nav-link">contact</a>
         <button
           type="button"
@@ -232,209 +232,174 @@
       </svg>
     </div>
 
-    <!-- Selected Work & Domain Impact -->
-    <section class="section" id="selected-work" aria-labelledby="selected-work-title">
+    <!-- Compact Work Experience Tree -->
+    <section class="section section-subtle" id="experience" aria-labelledby="experience-title">
       <div class="container">
         <div class="section-header reveal">
-          <p class="eyebrow">SELECTED WORK</p>
-          <h2 class="section-title" id="selected-work-title">
-            <span class="scribble-circle-wrap scribble-tight">
-              Built
-              <svg class="scribble-svg scribble-oval" viewBox="0 0 180 92" preserveAspectRatio="none" aria-hidden="true">
-                <path
-                  d="M20,48 C14,20 58,8 102,12 C148,16 172,34 166,58 C160,78 118,84 74,80 C34,76 12,62 18,36"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="3.2"
-                  stroke-linecap="round"
-                />
-              </svg>
-            </span>,
-            validated, and scaled
-            <br />
+          <p class="eyebrow">WORK EXPERIENCE</p>
+          <h2 class="section-title section-title-md" id="experience-title">
             <span class="scribble-underline-wrap">
-              across domains
-              <svg class="scribble-svg scribble-line" viewBox="0 0 320 18" preserveAspectRatio="none" aria-hidden="true">
+              9+ years
+              <svg class="scribble-svg scribble-line" viewBox="0 0 220 18" preserveAspectRatio="none" aria-hidden="true">
                 <path
-                  d="M4,11 C74,6 184,13 316,9"
+                  d="M4,10 C56,6 132,13 216,8"
                   fill="none"
                   stroke="currentColor"
                   stroke-width="3.4"
                   stroke-linecap="round"
                 />
               </svg>
-            </span>.
+            </span>
+            across FinTech, HealthTech &amp; enterprise.
           </h2>
         </div>
 
-        <!-- Showcase 1: Text Left, Visual Right -->
-        <article class="showcase-row reveal">
-          <div class="showcase-info">
-            <div class="showcase-badge">
-              <span class="badge-mark" aria-hidden="true">TC</span>
-              <span class="showcase-title">Tata Capital</span>
+        <div class="career-tree reveal" role="list">
+          <!-- Tata Capital -->
+          <article class="tree-node is-current" role="listitem">
+            <div class="company-logo-tile logo-wide">
+              <img src="assets/logos/tata-capital.svg" alt="Tata Capital logo" />
             </div>
-            <p class="showcase-role">Tech Product Manager &middot; Jan 2026 &ndash; Present</p>
-            <p class="showcase-desc">
-              Partnering with business, engineering, and QA teams to ship high-priority FinTech initiatives &mdash; translating requirements into crisp epics, prioritizing sprints with data insights, and driving continuous product improvement.
-            </p>
-            <div class="showcase-actions">
-              <button type="button" class="text-arrow-btn showcase-trigger" data-case="tata-capital">
-                View details <span aria-hidden="true">&rarr;</span>
-              </button>
-              <span class="showcase-domain">FinTech &middot; Enterprise</span>
+            <div class="tree-card">
+              <div class="tree-header">
+                <div class="tree-company-wrap">
+                  <h3 class="tree-company">Tata Capital</h3>
+                  <span class="current-pill">Current</span>
+                </div>
+                <span class="tree-period">Jan 2026 &ndash; Present</span>
+              </div>
+              <p class="tree-role-single">Tech Product Manager (via Ethos HR Management)</p>
+              <p class="tree-summary">
+                Partnering with business, engineering, and QA to ship FinTech initiatives &mdash; epics, prioritization, and data-backed Agile sprints.
+              </p>
+              <div class="tree-meta-action">
+                <button type="button" class="tree-detail-btn showcase-trigger" data-case="tata-capital">
+                  View highlights &rarr;
+                </button>
+              </div>
             </div>
-          </div>
-          <div class="showcase-visual-wrap">
-            <button type="button" class="visual-card showcase-trigger" data-case="tata-capital" aria-label="View Tata Capital case details">
-              <img
-                src="assets/showcase-fintech.jpg"
-                alt="Minimal FinTech product roadmap and sprint analytics mockup"
-              />
-            </button>
-          </div>
-        </article>
+          </article>
 
-        <!-- Showcase 2: Visual Left, Text Right -->
-        <article class="showcase-row showcase-reverse reveal">
-          <div class="showcase-visual-wrap">
-            <button type="button" class="visual-card showcase-trigger" data-case="integrichain" aria-label="View IntegriChain case details">
-              <img
-                src="assets/showcase-healthtech.jpg"
-                alt="Minimal US healthcare compliance and validation analytics mockup"
-              />
-            </button>
-          </div>
-          <div class="showcase-info">
-            <div class="showcase-badge">
-              <span class="badge-mark badge-mark-light" aria-hidden="true">IC</span>
-              <span class="showcase-title">IntegriChain</span>
+          <!-- Redpluto Analytics -->
+          <article class="tree-node" role="listitem">
+            <div class="company-logo-tile">
+              <img src="assets/logos/redpluto.png" alt="Redpluto Analytics logo" />
             </div>
-            <p class="showcase-role">Sr. QA Engineer &amp; Compliance Consultant &middot; 2022 &ndash; 2025</p>
-            <p class="showcase-desc">
-              Led QA teams and compliance assessments for US pharmaceutical &amp; healthcare clients. Automated manual reporting workflows, validated manufacturer pricing data, and facilitated Agile delivery across complex regulated releases.
-            </p>
-            <div class="showcase-actions">
-              <button type="button" class="text-arrow-btn showcase-trigger" data-case="integrichain">
-                View details <span aria-hidden="true">&rarr;</span>
-              </button>
-              <span class="showcase-domain">HealthTech &middot; Compliance</span>
+            <div class="tree-card">
+              <div class="tree-header">
+                <h3 class="tree-company">Redpluto Analytics</h3>
+                <span class="tree-period">May 2025 &ndash; Jun 2025</span>
+              </div>
+              <p class="tree-role-single">Product Manager</p>
+              <p class="tree-summary">
+                Defined product vision, prioritized features with data insights, and collaborated across engineering, design, and marketing.
+              </p>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Showcase 3: Text Left, Visual Right -->
-        <article class="showcase-row reveal">
-          <div class="showcase-info">
-            <div class="showcase-badge">
-              <span class="badge-mark badge-mark-blue" aria-hidden="true">AI</span>
-              <span class="showcase-title">AI Product Lab</span>
+          <!-- IntegriChain (nested sub-tree for 2 roles) -->
+          <article class="tree-node" role="listitem">
+            <div class="company-logo-tile">
+              <img src="assets/logos/integrichain-128.png" alt="IntegriChain logo" />
             </div>
-            <p class="showcase-role">IIT Delhi Tech PM &middot; Development Focus</p>
-            <p class="showcase-desc">
-              Designing practical blueprints for AI-enabled enterprise automation: structured use-case discovery, RAG retrieval flows, LLM prompt engineering, model evaluation frameworks, and responsible human-in-the-loop reviews.
-            </p>
-            <div class="showcase-actions">
-              <button type="button" class="text-arrow-btn showcase-trigger" data-case="ai-lab">
-                View framework <span aria-hidden="true">&rarr;</span>
-              </button>
-              <span class="showcase-domain">GenAI &middot; Agents &middot; n8n</span>
+            <div class="tree-card">
+              <div class="tree-header">
+                <h3 class="tree-company">IntegriChain</h3>
+                <span class="tree-period">Jun 2022 &ndash; Apr 2025</span>
+              </div>
+              <ul class="tree-sub-list">
+                <li class="tree-sub-item">
+                  <div class="tree-sub-head">
+                    <span class="tree-sub-role">Senior Software Quality Engineer</span>
+                    <span class="tree-sub-period">Mar 2024 &ndash; Apr 2025</span>
+                  </div>
+                  <p class="tree-sub-note">Led QA teams for US pharma &amp; healthcare releases; managed defect resolution in Jira.</p>
+                </li>
+                <li class="tree-sub-item">
+                  <div class="tree-sub-head">
+                    <span class="tree-sub-role">Consultant &ndash; Compliance &amp; Analytics</span>
+                    <span class="tree-sub-period">Jun 2022 &ndash; Mar 2024</span>
+                  </div>
+                  <p class="tree-sub-note">Led state healthcare compliance assessments, pricing analysis, and manual workflow automation.</p>
+                </li>
+              </ul>
+              <div class="tree-meta-action">
+                <button type="button" class="tree-detail-btn showcase-trigger" data-case="integrichain">
+                  View highlights &rarr;
+                </button>
+              </div>
             </div>
-          </div>
-          <div class="showcase-visual-wrap">
-            <button type="button" class="visual-card showcase-trigger" data-case="ai-lab" aria-label="View AI Product Lab framework details">
-              <img
-                src="assets/showcase-ai-lab.jpg"
-                alt="Enterprise AI product workflow diagram showing query, RAG, LLM evaluation, human-in-the-loop, and automated action"
-              />
-            </button>
-          </div>
-        </article>
-      </div>
-    </section>
+          </article>
 
-    <!-- Experience Timeline & Credentials -->
-    <section class="section section-subtle" id="experience" aria-labelledby="experience-title">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="eyebrow">CAREER PATH</p>
-          <h2 class="section-title section-title-md" id="experience-title">
-            9+ years across product, analytics &amp; quality.
-          </h2>
+          <!-- Subhagi Investment -->
+          <article class="tree-node" role="listitem">
+            <div class="company-logo-tile">
+              <img src="assets/logos/subhagi-128.png" alt="Subhagi Investment logo" />
+            </div>
+            <div class="tree-card">
+              <div class="tree-header">
+                <h3 class="tree-company">Subhagi Investment</h3>
+                <span class="tree-period">Nov 2020 &ndash; Mar 2022</span>
+              </div>
+              <p class="tree-role-single">Sr. Executive &ndash; Portfolio Mgmt &amp; Mutual Fund Analyst</p>
+              <p class="tree-summary">
+                Built custom client portfolio tools, wrote epics &amp; user stories, and maintained centralized client operations data.
+              </p>
+            </div>
+          </article>
+
+          <!-- Lantern Techlabs (nested sub-tree for 2 roles) -->
+          <article class="tree-node" role="listitem">
+            <div class="company-logo-tile logo-mono" aria-label="Lantern Techlabs monogram">LT</div>
+            <div class="tree-card">
+              <div class="tree-header">
+                <h3 class="tree-company">Lantern Techlabs</h3>
+                <span class="tree-period">Jun 2017 &ndash; Mar 2019</span>
+              </div>
+              <ul class="tree-sub-list">
+                <li class="tree-sub-item">
+                  <div class="tree-sub-head">
+                    <span class="tree-sub-role">Associate Manager &ndash; Business Analysis</span>
+                    <span class="tree-sub-period">Mar 2018 &ndash; Mar 2019</span>
+                  </div>
+                  <p class="tree-sub-note">Mentored business analysts across projects and delivered executive stakeholder reporting.</p>
+                </li>
+                <li class="tree-sub-item">
+                  <div class="tree-sub-head">
+                    <span class="tree-sub-role">Senior Analyst</span>
+                    <span class="tree-sub-period">Jun 2017 &ndash; Mar 2018</span>
+                  </div>
+                  <p class="tree-sub-note">Translated multi-stakeholder business needs into clear technical specifications.</p>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- TCS -->
+          <article class="tree-node" role="listitem">
+            <div class="company-logo-tile logo-wide">
+              <img src="assets/logos/tcs.png" alt="Tata Consultancy Services logo" />
+            </div>
+            <div class="tree-card">
+              <div class="tree-header">
+                <h3 class="tree-company">Tata Consultancy Services (TCS)</h3>
+                <span class="tree-period">May 2013 &ndash; Apr 2015</span>
+              </div>
+              <p class="tree-role-single">Business Process Analyst</p>
+              <p class="tree-summary">
+                Identified process inefficiencies and rolled out structured improvements across business units.
+              </p>
+            </div>
+          </article>
         </div>
 
-        <div class="timeline-list reveal">
-          <div class="timeline-item">
-            <div class="timeline-period">Jan 2026 &ndash; Present</div>
-            <div class="timeline-content">
-              <h3 class="timeline-role">Tech Product Manager</h3>
-              <p class="timeline-company">Tata Capital (through Ethos HR Management)</p>
-              <p class="timeline-desc">Partnering across business, engineering, and QA to ship technology initiatives, author epics &amp; user stories, and drive data-backed Agile execution.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-period">May 2025 &ndash; Jun 2025</div>
-            <div class="timeline-content">
-              <h3 class="timeline-role">Product Manager</h3>
-              <p class="timeline-company">Redpluto Analytics</p>
-              <p class="timeline-desc">Defined product vision and prioritized features using data insights; partnered with engineering, design, and marketing for end-to-end delivery.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-period">Mar 2024 &ndash; Apr 2025</div>
-            <div class="timeline-content">
-              <h3 class="timeline-role">Senior Software Quality Engineer</h3>
-              <p class="timeline-company">IntegriChain</p>
-              <p class="timeline-desc">Led and mentored QA teams serving US pharmaceutical and healthcare clients across functional, regression, usability, and performance testing.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-period">Jun 2022 &ndash; Mar 2024</div>
-            <div class="timeline-content">
-              <h3 class="timeline-role">Consultant &ndash; Compliance &amp; Analytics</h3>
-              <p class="timeline-company">IntegriChain</p>
-              <p class="timeline-desc">Led compliance assessments for state healthcare reporting, analyzed pricing strategies, automated manual workflows, and facilitated Agile ceremonies.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-period">Nov 2020 &ndash; Mar 2022</div>
-            <div class="timeline-content">
-              <h3 class="timeline-role">Senior Executive &ndash; Portfolio Management &amp; Mutual Fund Analyst</h3>
-              <p class="timeline-company">Subhagi Investment</p>
-              <p class="timeline-desc">Built custom client portfolio tools and templates, translated business needs into epics and user stories, and maintained a centralized client database.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-period">Mar 2018 &ndash; Mar 2019</div>
-            <div class="timeline-content">
-              <h3 class="timeline-role">Associate Manager &ndash; Business Analysis</h3>
-              <p class="timeline-company">Lantern Techlabs</p>
-              <p class="timeline-desc">Managed and mentored business analysts across multi-project portfolios; delivered executive reporting for stakeholder visibility.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-period">Jun 2017 &ndash; Mar 2018</div>
-            <div class="timeline-content">
-              <h3 class="timeline-role">Senior Analyst</h3>
-              <p class="timeline-company">Lantern Techlabs</p>
-              <p class="timeline-desc">Delivered solutions for complex, multi-stakeholder projects and translated business requirements into technical specifications.</p>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-period">May 2013 &ndash; Apr 2015</div>
-            <div class="timeline-content">
-              <h3 class="timeline-role">Business Process Analyst</h3>
-              <p class="timeline-company">Tata Consultancy Services (TCS)</p>
-              <p class="timeline-desc">Identified process inefficiencies and implemented structured business process improvements across enterprise business units.</p>
-            </div>
-          </div>
+        <div class="ai-focus-strip reveal">
+          <p class="ai-focus-text">
+            <strong>AI Product Focus:</strong> GenAI, LLMs, RAG, Agents, Evaluation &amp; Human-in-the-Loop Workflows
+          </p>
+          <button type="button" class="text-arrow-btn showcase-trigger" data-case="ai-lab">
+            AI framework <span aria-hidden="true">&rarr;</span>
+          </button>
         </div>
       </div>
     </section>
