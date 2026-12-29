@@ -42,7 +42,7 @@
   items.forEach((el) => observer.observe(el));
 })();
 
-// Detail Modal Content (My Story)
+// Detail Modal Content (My Story + 5 Case Studies)
 const CASE_DETAILS = {
   story: {
     eyebrow: "MY STORY",
@@ -54,6 +54,73 @@ const CASE_DETAILS = {
       <p>I moved into product in 2025 with Redpluto Analytics, completed IIT Delhi&rsquo;s executive programme, and joined Tata Capital as a Tech Product Manager in January 2026.</p>
     `,
     tags: ["Tata Capital", "IntegriChain", "Redpluto Analytics", "IIT Delhi", "TCS"],
+  },
+  patrata: {
+    eyebrow: "CASE STUDY 01 · LENDING",
+    title: "Patrata: loan eligibility in ~90 seconds",
+    meta: "Lending Operations · Digital Loan Eligibility & Soft Scrubbing",
+    body: `
+      <ul>
+        <li><strong>Problem:</strong> Eligibility checks relied on manual customer data validation and verification, slowing down loan screening and decisioning.</li>
+        <li><strong>My role:</strong> Managed development of the automated customer soft-scrubbing and eligibility assessment platform across lending criteria evaluation.</li>
+        <li><strong>Key decision:</strong> Consolidated profile validation and rule-based screening into an automated workflow to reduce manual verification and operational turnaround time.</li>
+        <li><strong>Result:</strong> Enabled end-to-end customer eligibility assessment within approximately 90 seconds through automated workflows.</li>
+      </ul>
+    `,
+    tags: ["Lending", "Soft Scrubbing", "~90s TAT", "Automation"],
+  },
+  ecl: {
+    eyebrow: "CASE STUDY 02 · FINANCIAL SERVICES",
+    title: "Expected Credit Loss System",
+    meta: "Financial Services · Credit Risk Computation & Reporting",
+    body: `
+      <ul>
+        <li><strong>Problem:</strong> Credit loss estimation depended on manual calculations and spreadsheet-based processes.</li>
+        <li><strong>My role:</strong> Managed development of the automated ECL platform, integrating historical and forward-looking risk parameters including TTC PD, PIT PD, WIRR, and LGD.</li>
+        <li><strong>Result:</strong> Replaced manual spreadsheet dependency with centralized, automated credit risk computation and reporting.</li>
+      </ul>
+    `,
+    tags: ["Credit Risk", "TTC PD", "PIT PD", "WIRR", "LGD"],
+  },
+  partnership: {
+    eyebrow: "CASE STUDY 03 · CO-LENDING",
+    title: "Partnership 360",
+    meta: "Co-Lending · Partner Lifecycle Management Platform",
+    body: `
+      <ul>
+        <li><strong>Problem:</strong> Lending and co-lending operations required manual intervention across partner onboarding, transactions, and reconciliation.</li>
+        <li><strong>My role:</strong> Conceptualized and managed the end-to-end platform covering partner onboarding, configuration, digital lifecycle management, reconciliation, and settlement.</li>
+        <li><strong>Result:</strong> Built a centralized, system-driven ecosystem that streamlined operations through end-to-end workflow automation.</li>
+      </ul>
+    `,
+    tags: ["Co-Lending", "Onboarding", "Reconciliation", "Settlement"],
+  },
+  opd: {
+    eyebrow: "CASE STUDY 04 · HEALTHCARE / EHR",
+    title: "OPD Management System",
+    meta: "Healthcare / EHR · Outpatient Clinic Operations",
+    body: `
+      <ul>
+        <li><strong>Problem:</strong> OPD clinics managed patient registration, appointment scheduling, prescriptions, and records with manual administrative recordkeeping.</li>
+        <li><strong>My role:</strong> Developed and managed an integrated solution covering patient registration, digital medical history, appointments, prescriptions, and diagnostic records.</li>
+        <li><strong>Result:</strong> Digitized day-to-day OPD operations into a centralized platform for doctors to manage patient journeys and clinical records efficiently.</li>
+      </ul>
+    `,
+    tags: ["Healthcare", "EHR", "Appointments", "Digital Records"],
+  },
+  rpa: {
+    eyebrow: "CASE STUDY 05 · PROCESS AUTOMATION",
+    title: "RPA initiatives",
+    meta: "Enterprise Operations · Business Process Automation",
+    body: `
+      <p>Managed and delivered multiple robotic process automation initiatives to eliminate repetitive, rule-based manual workflows across business and operational functions.</p>
+      <ul>
+        <li>Identified repetitive, rule-based business processes suitable for automation.</li>
+        <li>Automated data processing and validation to reduce human intervention.</li>
+        <li>Improved operational efficiency, accuracy, and processing turnaround time.</li>
+      </ul>
+    `,
+    tags: ["RPA", "Process Automation", "Data Validation", "Operations"],
   },
 };
 
@@ -91,6 +158,16 @@ const CASE_DETAILS = {
   if (storyBtn) {
     storyBtn.addEventListener("click", () => openModal("story"));
   }
+
+  document.querySelectorAll(".case-trigger").forEach((card) => {
+    card.addEventListener("click", () => openModal(card.getAttribute("data-case")));
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openModal(card.getAttribute("data-case"));
+      }
+    });
+  });
 
   if (closeBtn) closeBtn.addEventListener("click", closeModal);
   if (modal) {

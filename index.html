@@ -282,11 +282,11 @@
       </svg>
     </div>
 
-    <!-- Key Products & Projects Delivered -->
+    <!-- Key Products & Projects Delivered (Editorial Showcase) -->
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="container">
-        <div class="section-header reveal">
-          <p class="eyebrow">CASE STUDIES</p>
+        <div class="section-header section-header-center reveal">
+          <span class="editorial-pill">Case Studies</span>
           <h2 class="section-title section-title-md" id="projects-title">
             Key products &amp; projects
             <span class="scribble-underline-wrap">
@@ -304,81 +304,83 @@
           </h2>
         </div>
 
-        <div class="projects-grid reveal">
-          <!-- 01 Patrata -->
-          <article class="project-card project-card-highlight">
-            <div class="project-top">
-              <span class="project-index">01</span>
-              <span class="project-metric">~90s assessment</span>
-            </div>
-            <h3 class="project-title">Patrata: loan eligibility in ~90 seconds</h3>
-            <p class="project-meta-line">Lending Operations &middot; Digital Loan Eligibility &amp; Soft Scrubbing</p>
-            <dl class="case-list">
-              <div><dt>Problem</dt><dd>Eligibility checks relied on manual customer data validation and verification, slowing down loan screening and decisioning.</dd></div>
-              <div><dt>My role</dt><dd>Managed development of the automated customer soft-scrubbing and eligibility assessment platform across lending criteria evaluation.</dd></div>
-              <div><dt>Key decision</dt><dd>Consolidated profile validation and rule-based screening into an automated workflow to reduce manual verification and operational turnaround time.</dd></div>
-              <div><dt>Result</dt><dd>Enabled end-to-end customer eligibility assessment within approximately 90 seconds through automated workflows.</dd></div>
-            </dl>
-          </article>
-
-          <!-- 02 ECL -->
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-index">02</span>
-              <span class="project-domain">Financial Services</span>
-            </div>
-            <h3 class="project-title">Expected Credit Loss System</h3>
-            <p class="project-meta-line">Financial Services &middot; Credit Risk Computation &amp; Reporting</p>
-            <dl class="case-list">
-              <div><dt>Problem</dt><dd>Credit loss estimation depended on manual calculations and spreadsheet-based processes.</dd></div>
-              <div><dt>My role</dt><dd>Managed development of the automated ECL platform, integrating historical and forward-looking risk parameters including TTC PD, PIT PD, WIRR, and LGD.</dd></div>
-              <div><dt>Result</dt><dd>Replaced manual spreadsheet dependency with centralized, automated credit risk computation and reporting.</dd></div>
-            </dl>
-          </article>
-
-          <!-- 03 Partnership 360 -->
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-index">03</span>
-              <span class="project-domain">Co-Lending</span>
-            </div>
-            <h3 class="project-title">Partnership 360</h3>
-            <p class="project-meta-line">Co-Lending &middot; Partner Lifecycle Management Platform</p>
-            <dl class="case-list">
-              <div><dt>Problem</dt><dd>Lending and co-lending operations required manual intervention across partner onboarding, transactions, and reconciliation.</dd></div>
-              <div><dt>My role</dt><dd>Conceptualized and managed the end-to-end platform covering partner onboarding, configuration, digital lifecycle management, reconciliation, and settlement.</dd></div>
-              <div><dt>Result</dt><dd>Built a centralized, system-driven ecosystem that streamlined operations through end-to-end workflow automation.</dd></div>
-            </dl>
-          </article>
-
-          <!-- 04 OPD Management System -->
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-index">04</span>
-              <span class="project-domain">Healthcare &middot; EHR</span>
-            </div>
-            <h3 class="project-title">OPD Management System</h3>
-            <p class="project-meta-line">Healthcare / EHR &middot; Outpatient Clinic Operations</p>
-            <dl class="case-list">
-              <div><dt>Problem</dt><dd>OPD clinics managed patient registration, appointment scheduling, prescriptions, and records with manual administrative recordkeeping.</dd></div>
-              <div><dt>My role</dt><dd>Developed and managed an integrated solution covering patient registration, digital medical history, appointments, prescriptions, and diagnostic records.</dd></div>
-              <div><dt>Result</dt><dd>Digitized day-to-day OPD operations into a centralized platform for doctors to manage patient journeys and clinical records efficiently.</dd></div>
-            </dl>
-          </article>
-
-          <!-- 05 RPA initiatives -->
-          <article class="project-card project-card-wide">
-            <div class="project-top">
-              <span class="project-index">05</span>
-              <span class="project-domain">Process Automation</span>
-            </div>
-            <h3 class="project-title">RPA initiatives</h3>
-            <p class="project-meta-line">Enterprise Operations &middot; Business Process Automation</p>
-            <p class="project-desc">
-              Managed and delivered multiple robotic process automation initiatives to eliminate repetitive, rule-based manual workflows &mdash; automating data processing and validation to reduce human intervention and improve operational efficiency, accuracy, and turnaround time.
+        <!-- Featured Wide Card: Patrata -->
+        <article class="ed-featured case-trigger reveal" data-case="patrata" role="button" tabindex="0" aria-label="Open Patrata case study">
+          <div class="ed-featured-media">
+            <img src="assets/projects/patrata.jpg" alt="Smartphone showing clean loan eligibility confirmation screen on a sunlit oak desk" />
+          </div>
+          <div class="ed-featured-content">
+            <span class="ed-tag">Lending &middot; Soft Scrubbing</span>
+            <h3 class="ed-featured-title">Patrata: loan eligibility in ~90 seconds</h3>
+            <p class="ed-desc">
+              Replaced manual customer data validation and verification with an automated eligibility workflow &mdash; delivering end-to-end loan screening in approximately 90 seconds.
             </p>
+            <div class="ed-featured-meta">
+              <span class="ed-dot-meta">~90s assessment</span>
+              <span class="ed-read-more">Read case study &rarr;</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3-Column Photo Grid: ECL, Partnership 360, OPD -->
+        <div class="ed-grid reveal">
+          <article class="ed-card case-trigger" data-case="ecl" role="button" tabindex="0" aria-label="Open Expected Credit Loss System case study">
+            <div class="ed-card-media">
+              <img src="assets/projects/ecl.jpg" alt="Minimalist financial analytics laptop and notebook on a sunlit desk" />
+              <span class="ed-tag ed-tag-float">Financial Services</span>
+            </div>
+            <div class="ed-card-body">
+              <h3 class="ed-card-title">Expected Credit Loss System</h3>
+              <p class="ed-desc">
+                Automated credit risk computation integrating TTC PD, PIT PD, WIRR, and LGD &mdash; replacing manual spreadsheet processes.
+              </p>
+            </div>
+          </article>
+
+          <article class="ed-card case-trigger" data-case="partnership" role="button" tabindex="0" aria-label="Open Partnership 360 case study">
+            <div class="ed-card-media">
+              <img src="assets/projects/partnership.jpg" alt="Two professionals collaborating over a laptop and tablet in a sunlit modern office" />
+              <span class="ed-tag ed-tag-float">Co-Lending</span>
+            </div>
+            <div class="ed-card-body">
+              <h3 class="ed-card-title">Partnership 360</h3>
+              <p class="ed-desc">
+                End-to-end partner lifecycle platform covering onboarding, configuration, automated reconciliation, and settlement.
+              </p>
+            </div>
+          </article>
+
+          <article class="ed-card case-trigger" data-case="opd" role="button" tabindex="0" aria-label="Open OPD Management System case study">
+            <div class="ed-card-media">
+              <img src="assets/projects/opd.jpg" alt="Modern outpatient clinic desk with scheduling tablet and stethoscope" />
+              <span class="ed-tag ed-tag-float">Healthcare &middot; EHR</span>
+            </div>
+            <div class="ed-card-body">
+              <h3 class="ed-card-title">OPD Management System</h3>
+              <p class="ed-desc">
+                Centralized outpatient clinic platform digitizing registration, appointments, prescriptions, and medical records.
+              </p>
+            </div>
           </article>
         </div>
+
+        <!-- Secondary Wide Card: RPA Initiatives -->
+        <article class="ed-featured ed-featured-compact ed-featured-reverse case-trigger reveal" data-case="rpa" role="button" tabindex="0" aria-label="Open RPA initiatives case study">
+          <div class="ed-featured-content">
+            <span class="ed-tag">Process Automation</span>
+            <h3 class="ed-featured-title">RPA initiatives</h3>
+            <p class="ed-desc">
+              Managed multiple robotic process automation initiatives eliminating repetitive, rule-based manual workflows &mdash; improving operational efficiency, accuracy, and turnaround time.
+            </p>
+            <div class="ed-featured-meta">
+              <span class="ed-dot-meta">Enterprise Operations</span>
+              <span class="ed-read-more">Read case study &rarr;</span>
+            </div>
+          </div>
+          <div class="ed-featured-media ed-media-right">
+            <img src="assets/projects/rpa.jpg" alt="Minimalist desk monitor displaying clean blue workflow automation diagram" />
+          </div>
+        </article>
       </div>
     </section>
 
