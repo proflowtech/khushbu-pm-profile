@@ -154,11 +154,6 @@ const CASE_DETAILS = {
     document.body.style.overflow = "";
   }
 
-  const storyBtn = document.getElementById("open-story-btn");
-  if (storyBtn) {
-    storyBtn.addEventListener("click", () => openModal("story"));
-  }
-
   document.querySelectorAll(".case-trigger").forEach((card) => {
     card.addEventListener("click", () => openModal(card.getAttribute("data-case")));
     card.addEventListener("keydown", (e) => {
